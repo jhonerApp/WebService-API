@@ -1,0 +1,201 @@
+[
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyCondensers",
+    "Method": "GetAccessories",
+    "RelativePath": "GetAccessories",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "CtlThermokeyCondensers.AccessoriesQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyCondensers",
+    "Method": "GetAccessoriesPrice",
+    "RelativePath": "GetAccessoriesPrice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "CtlThermokeyCondensers.AccessoriesPriceQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtladjustmentDialog",
+    "Method": "GetCapacityComputation",
+    "RelativePath": "GetCapacityAdjustment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "AdjustmentDialogs.Adjusment\u002BAdjustQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlCustomers",
+    "Method": "Get",
+    "RelativePath": "GetCompanyDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyCondensers",
+    "Method": "GetComputation",
+    "RelativePath": "GetComputation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "CtlThermokeyCondensers.ComputationQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyDataIII",
+    "Method": "GetCondenserModel",
+    "RelativePath": "GetCondenserModel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyDataIII",
+    "Method": "GetCondenserTypes",
+    "RelativePath": "GetCondenserTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Cardano_ws_main.Controllers.CtEnergyAnalysis",
+    "Method": "GetEnergyAnalysis",
+    "RelativePath": "GetEnergyAnalysis",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "EnergyAnalysis.EAnalysisDetails\u002BEAnalysisQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtladjustmentDialog",
+    "Method": "GetFanFlowComputation",
+    "RelativePath": "GetFanAdjustment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "AdjustmentDialogs.Adjusment\u002BAdjustQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyDataIII",
+    "Method": "GetFanConnection",
+    "RelativePath": "GetFanConnection",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyCondensers",
+    "Method": "GetPerformance",
+    "RelativePath": "GetPerformance",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "CtlThermokeyCondensers.PerformanceQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlThermokeyDataIII",
+    "Method": "GetRefType",
+    "RelativePath": "GetRefType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlCustomers",
+    "Method": "Create",
+    "RelativePath": "InsertCompanyDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "comp",
+        "Type": "CtlDialogsCustomers.CompanyQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "cardano_ws_main.Controllers.CtlCustomers",
+    "Method": "UpdateCompanyDetails",
+    "RelativePath": "UpdateCompanyDetails",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "comp",
+        "Type": "CtlDialogsCustomers.CompanyQuery",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

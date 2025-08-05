@@ -1,0 +1,472 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\accessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\accessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AA69FF-9EF8-408B-B239-0A63CE380F91}|TestUpdateDatabase\\TestUpdateDatabase.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\testupdatedatabase\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{89AA69FF-9EF8-408B-B239-0A63CE380F91}|TestUpdateDatabase\\TestUpdateDatabase.vbproj|solutionrelative:testupdatedatabase\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\databaseservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\databaseservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\thermokeycondenseraccessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\thermokeycondenseraccessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\appdbcontext.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\appdbcontext.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\idatabaseservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\idatabaseservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\condenserlist.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\condenserlist.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\microchannelnewdatabase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\microchannelnewdatabase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\fanconnection.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\fanconnection.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\condenserretype.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\condenserretype.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\condensertype.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\condensertype.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BAE544D-706D-47F1-A6AE-42C17303EA4F}|CtlDialogsCustomers\\CtlDialogsCustomers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctldialogscustomers\\thermokeycustomer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3BAE544D-706D-47F1-A6AE-42C17303EA4F}|CtlDialogsCustomers\\CtlDialogsCustomers.vbproj|solutionrelative:ctldialogscustomers\\thermokeycustomer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano.database\\entities\\company.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{AC5CED01-8F5B-4B79-AE8D-8B2326164AB0}|Cardano.Database\\Cardano.Database.vbproj|solutionrelative:cardano.database\\entities\\company.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeycondensers\\drawingparameters.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|solutionrelative:ctlthermokeycondensers\\drawingparameters.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\ec_accessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\ec_accessories.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeycondensers\\ctlthermokeycondensersworkbookiicustomer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|solutionrelative:ctlthermokeycondensers\\ctlthermokeycondensersworkbookiicustomer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeycondensers\\tkmicro25drawingparameters.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|solutionrelative:ctlthermokeycondensers\\tkmicro25drawingparameters.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeycondensers\\cardanoextendedcalculationfebruary2014.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{24E6AEB5-59F8-4BFB-96FB-A21FC798AFB8}|CtlThermokeyCondensers\\CtlThermokeyCondensers.vbproj|solutionrelative:ctlthermokeycondensers\\cardanoextendedcalculationfebruary2014.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\cardanoextendedcalculationfebruary2014.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\cardanoextendedcalculationfebruary2014.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\fundamentalheatexchangeequations.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\fundamentalheatexchangeequations.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\new_ecfansdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\new_ecfansdata.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctlthermokeydataiii\\extended_calculationenginenh3_tkmicro32.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{773D0911-2982-4BA5-B601-A29F55BA20B9}|CtlThermokeyDataIII\\CtlThermokeyDataIII.vbproj|solutionrelative:ctlthermokeydataiii\\extended_calculationenginenh3_tkmicro32.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano-ws-main\\controllers\\ctlcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|solutionrelative:cardano-ws-main\\controllers\\ctlcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BAE544D-706D-47F1-A6AE-42C17303EA4F}|CtlDialogsCustomers\\CtlDialogsCustomers.vbproj|d:\\repository\\thermal\\cardano-ws-main\\database\\ctldialogscustomers\\model\\company.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3BAE544D-706D-47F1-A6AE-42C17303EA4F}|CtlDialogsCustomers\\CtlDialogsCustomers.vbproj|solutionrelative:ctldialogscustomers\\model\\company.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano-ws-main\\controllers\\ctladjustmentdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|solutionrelative:cardano-ws-main\\controllers\\ctladjustmentdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|d:\\repository\\thermal\\cardano-ws-main\\database\\cardano-ws-main\\controllers\\ctlthermokeycondensers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD3AA1C-7D83-432B-BDA4-CC90EE84F2D9}|Cardano-ws-main\\Cardano-ws-main.csproj|solutionrelative:cardano-ws-main\\controllers\\ctlthermokeycondensers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Accessories.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\Accessories.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\Accessories.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\Accessories.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\Accessories.vb",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:51:44.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseService.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\DatabaseService.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\DatabaseService.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\DatabaseService.vb",
+              "RelativeToolTip": "Cardano.Database\\DatabaseService.vb",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-29T11:59:19.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\TestUpdateDatabase\\Program.vb",
+              "RelativeDocumentMoniker": "TestUpdateDatabase\\Program.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\TestUpdateDatabase\\Program.vb",
+              "RelativeToolTip": "TestUpdateDatabase\\Program.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T11:03:16.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\AppDbContext.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\AppDbContext.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\AppDbContext.vb",
+              "RelativeToolTip": "Cardano.Database\\AppDbContext.vb",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-29T13:58:09.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDatabaseService.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\IDatabaseService.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\IDatabaseService.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\IDatabaseService.vb",
+              "RelativeToolTip": "Cardano.Database\\IDatabaseService.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-29T14:11:31.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CondenserRetype.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserRetype.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\CondenserRetype.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserRetype.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\CondenserRetype.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:44:21.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CondenserList.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserList.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\CondenserList.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserList.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\CondenserList.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T09:35:18.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MicrochannelNewDataBase.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\MicrochannelNewDataBase.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\MicrochannelNewDataBase.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\MicrochannelNewDataBase.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\MicrochannelNewDataBase.vb",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:47:50.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FanConnection.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\FanConnection.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\FanConnection.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\FanConnection.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\FanConnection.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:29:18.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CondenserType.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserType.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\CondenserType.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\CondenserType.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\CondenserType.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:44:19.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ThermokeyCustomer.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlDialogsCustomers\\ThermokeyCustomer.vb",
+              "RelativeDocumentMoniker": "CtlDialogsCustomers\\ThermokeyCustomer.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlDialogsCustomers\\ThermokeyCustomer.vb",
+              "RelativeToolTip": "CtlDialogsCustomers\\ThermokeyCustomer.vb",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T09:01:17.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DrawingParameters.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\DrawingParameters.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyCondensers\\DrawingParameters.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\DrawingParameters.vb",
+              "RelativeToolTip": "CtlThermokeyCondensers\\DrawingParameters.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T08:54:03.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Company.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\Company.vb",
+              "RelativeDocumentMoniker": "Cardano.Database\\Entities\\Company.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano.Database\\Entities\\Company.vb",
+              "RelativeToolTip": "Cardano.Database\\Entities\\Company.vb",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwHYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-29T15:13:56.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EC_Accessories.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\EC_Accessories.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\EC_Accessories.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\EC_Accessories.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\EC_Accessories.vb",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEMAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T09:29:53.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CardanoExtendedCalculationFebruary2014.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\CardanoExtendedCalculationFebruary2014.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyCondensers\\CardanoExtendedCalculationFebruary2014.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\CardanoExtendedCalculationFebruary2014.vb",
+              "RelativeToolTip": "CtlThermokeyCondensers\\CardanoExtendedCalculationFebruary2014.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T08:54:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CtlThermokeyCondensersWorkbookIICustomer.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\CtlThermokeyCondensersWorkbookIICustomer.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyCondensers\\CtlThermokeyCondensersWorkbookIICustomer.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\CtlThermokeyCondensersWorkbookIICustomer.vb",
+              "RelativeToolTip": "CtlThermokeyCondensers\\CtlThermokeyCondensersWorkbookIICustomer.vb",
+              "ViewState": "AgIAAKJhAAAAAAAAAAAAAHEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-02T10:35:18.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TKMicro25DrawingParameters.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\TKMicro25DrawingParameters.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyCondensers\\TKMicro25DrawingParameters.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyCondensers\\TKMicro25DrawingParameters.vb",
+              "RelativeToolTip": "CtlThermokeyCondensers\\TKMicro25DrawingParameters.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T08:54:07.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FundamentalHeatExchangeEquations.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\FundamentalHeatExchangeEquations.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\FundamentalHeatExchangeEquations.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\FundamentalHeatExchangeEquations.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\FundamentalHeatExchangeEquations.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T15:49:24.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CardanoExtendedCalculationFebruary2014.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\CardanoExtendedCalculationFebruary2014.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\CardanoExtendedCalculationFebruary2014.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\CardanoExtendedCalculationFebruary2014.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\CardanoExtendedCalculationFebruary2014.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T15:49:27.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NEW_EcFansData.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\NEW_EcFansData.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\NEW_EcFansData.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\NEW_EcFansData.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\NEW_EcFansData.vb",
+              "ViewState": "AgIAAGABAAAAAAAAAAAkwGwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T15:36:49.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Extended_CalculationEngineNH3_TkMicro32.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\Extended_CalculationEngineNH3_TkMicro32.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\Extended_CalculationEngineNH3_TkMicro32.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\Extended_CalculationEngineNH3_TkMicro32.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\Extended_CalculationEngineNH3_TkMicro32.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T15:49:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CtladjustmentDialog.cs",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtladjustmentDialog.cs",
+              "RelativeDocumentMoniker": "Cardano-ws-main\\Controllers\\CtladjustmentDialog.cs",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtladjustmentDialog.cs",
+              "RelativeToolTip": "Cardano-ws-main\\Controllers\\CtladjustmentDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:59:01.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CtlCustomers.cs",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtlCustomers.cs",
+              "RelativeDocumentMoniker": "Cardano-ws-main\\Controllers\\CtlCustomers.cs",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtlCustomers.cs",
+              "RelativeToolTip": "Cardano-ws-main\\Controllers\\CtlCustomers.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:18:11.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Company.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlDialogsCustomers\\Model\\Company.vb",
+              "RelativeDocumentMoniker": "CtlDialogsCustomers\\Model\\Company.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlDialogsCustomers\\Model\\Company.vb",
+              "RelativeToolTip": "CtlDialogsCustomers\\Model\\Company.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-29T11:56:25.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CtlThermokeyCondensers.cs",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtlThermokeyCondensers.cs",
+              "RelativeDocumentMoniker": "Cardano-ws-main\\Controllers\\CtlThermokeyCondensers.cs",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\Cardano-ws-main\\Controllers\\CtlThermokeyCondensers.cs",
+              "RelativeToolTip": "Cardano-ws-main\\Controllers\\CtlThermokeyCondensers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T14:59:05.251Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "d2e6c9b9-df2e-4d08-bf51-a5eea652342d",
+        "Display": 1,
+        "X": 466,
+        "Y": 265,
+        "Width": 1110,
+        "Height": 522,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThermokeyCondenserAccessories.vb",
+              "DocumentMoniker": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\ThermokeyCondenserAccessories.vb",
+              "RelativeDocumentMoniker": "CtlThermokeyDataIII\\ThermokeyCondenserAccessories.vb",
+              "ToolTip": "D:\\Repository\\Thermal\\Cardano-ws-main\\database\\CtlThermokeyDataIII\\ThermokeyCondenserAccessories.vb",
+              "RelativeToolTip": "CtlThermokeyDataIII\\ThermokeyCondenserAccessories.vb",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-04T13:47:54.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

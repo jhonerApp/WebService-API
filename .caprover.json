@@ -1,0 +1,6 @@
+{
+  "appName": "cardano-webapi-testing",
+  "captainName": "captain",
+  "caproverUrl": "https://captain.srvnve02.cleverativity.com",
+  "dockerfilePath": "./Dockerfile"
+}

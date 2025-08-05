@@ -1,0 +1,883 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Cardano-ws-main",
+    "version": "1.0"
+  },
+  "paths": {
+    "/GetEnergyAnalysis": {
+      "post": {
+        "tags": [
+          "CtEnergyAnalysis"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EAnalysisQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EAnalysisQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EAnalysisQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetFanAdjustment": {
+      "post": {
+        "tags": [
+          "CtladjustmentDialog"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetCapacityAdjustment": {
+      "post": {
+        "tags": [
+          "CtladjustmentDialog"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdjustQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/InsertCompanyDetails": {
+      "post": {
+        "tags": [
+          "CtlCustomers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetCompanyDetails": {
+      "get": {
+        "tags": [
+          "CtlCustomers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/UpdateCompanyDetails": {
+      "put": {
+        "tags": [
+          "CtlCustomers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CompanyQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetComputation": {
+      "post": {
+        "tags": [
+          "CtlThermokeyCondensers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ComputationQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ComputationQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ComputationQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetPerformance": {
+      "post": {
+        "tags": [
+          "CtlThermokeyCondensers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerformanceQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerformanceQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PerformanceQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetAccessories": {
+      "post": {
+        "tags": [
+          "CtlThermokeyCondensers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetAccessoriesPrice": {
+      "post": {
+        "tags": [
+          "CtlThermokeyCondensers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesPriceQuery"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesPriceQuery"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessoriesPriceQuery"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetCondenserModel": {
+      "get": {
+        "tags": [
+          "CtlThermokeyDataIII"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetCondenserTypes": {
+      "get": {
+        "tags": [
+          "CtlThermokeyDataIII"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetFanConnection": {
+      "get": {
+        "tags": [
+          "CtlThermokeyDataIII"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/GetRefType": {
+      "get": {
+        "tags": [
+          "CtlThermokeyDataIII"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AccessoriesPriceQuery": {
+        "required": [
+          "accessoriesDiscount",
+          "condenserModel",
+          "fansConnection",
+          "flowDirection",
+          "id",
+          "refRigerantType",
+          "selectedItems",
+          "unitDiscount"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "refRigerantType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "flowDirection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "accessoriesDiscount": {
+            "type": "number",
+            "format": "double"
+          },
+          "unitDiscount": {
+            "type": "number",
+            "format": "double"
+          },
+          "selectedItems": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          "fansConnection": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AccessoriesQuery": {
+        "required": [
+          "condenserModel",
+          "id"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AdjustQuery": {
+        "required": [
+          "atmPressureInMetric",
+          "compressor",
+          "condenserModel",
+          "condensing",
+          "conderserId",
+          "dryBulb",
+          "percentAdjustment",
+          "refType",
+          "subCooling",
+          "unitsType"
+        ],
+        "type": "object",
+        "properties": {
+          "conderserId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "refType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "unitsType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "condensing": {
+            "type": "number",
+            "format": "double"
+          },
+          "percentAdjustment": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "compressor": {
+            "type": "number",
+            "format": "double"
+          },
+          "subCooling": {
+            "type": "number",
+            "format": "double"
+          },
+          "dryBulb": {
+            "type": "number",
+            "format": "double"
+          },
+          "atmPressureInMetric": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CompanyQuery": {
+        "required": [
+          "attentionOf",
+          "city",
+          "companyName",
+          "date",
+          "fax",
+          "offerNo",
+          "reference",
+          "softwareVersion",
+          "telephone"
+        ],
+        "type": "object",
+        "properties": {
+          "companyName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "attentionOf": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "city": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "telephone": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "fax": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "softwareVersion": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "offerNo": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reference": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ComputationQuery": {
+        "required": [
+          "airFlowDirection",
+          "atmosphericPress",
+          "compressor",
+          "condenserModel",
+          "condenserType",
+          "condensing",
+          "distance",
+          "dryBulb",
+          "fansConnection",
+          "refrigerantType",
+          "splValue",
+          "subCooling",
+          "thermalCapacity",
+          "tolerance",
+          "unitsType"
+        ],
+        "type": "object",
+        "properties": {
+          "condenserType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "fansConnection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "airFlowDirection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "unitsType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "condensing": {
+            "type": "number",
+            "format": "double"
+          },
+          "refrigerantType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "atmosphericPress": {
+            "type": "number",
+            "format": "double"
+          },
+          "splValue": {
+            "type": "number",
+            "format": "double"
+          },
+          "distance": {
+            "type": "number",
+            "format": "double"
+          },
+          "thermalCapacity": {
+            "type": "number",
+            "format": "double"
+          },
+          "tolerance": {
+            "type": "number",
+            "format": "double"
+          },
+          "compressor": {
+            "type": "number",
+            "format": "double"
+          },
+          "subCooling": {
+            "type": "number",
+            "format": "double"
+          },
+          "dryBulb": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "EAnalysisQuery": {
+        "required": [
+          "airflowRate",
+          "atmPressureInMetric",
+          "compressor",
+          "condenserId",
+          "condenserModel",
+          "condensing",
+          "currentFan",
+          "diameterInlet",
+          "diameterOutlet",
+          "distance",
+          "dryBulb",
+          "flowDirection",
+          "intEACondensingTemp",
+          "intEACurrentFixCapacity",
+          "intEADistance",
+          "intEAFinalAir",
+          "intEAInletAirTemp",
+          "intEANewFixCapacity",
+          "intEAStartingAir",
+          "intEAStep",
+          "isCalculateAirFlow",
+          "isCalculateCapacity",
+          "isSingleCaculation",
+          "noOfFans",
+          "power",
+          "price",
+          "refRigerantType",
+          "rpm",
+          "subCooling",
+          "tubeVolume",
+          "weight"
+        ],
+        "type": "object",
+        "properties": {
+          "condenserId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "isCalculateCapacity": {
+            "type": "boolean"
+          },
+          "isCalculateAirFlow": {
+            "type": "boolean"
+          },
+          "isSingleCaculation": {
+            "type": "boolean"
+          },
+          "intEACurrentFixCapacity": {
+            "type": "number",
+            "format": "double"
+          },
+          "intEANewFixCapacity": {
+            "type": "number",
+            "format": "double"
+          },
+          "intEAStartingAir": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "intEAInletAirTemp": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "intEAFinalAir": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "intEAStep": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "intEADistance": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "intEACondensingTemp": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "distance": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "flowDirection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "refRigerantType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "airflowRate": {
+            "type": "number",
+            "format": "double"
+          },
+          "rpm": {
+            "type": "number",
+            "format": "double"
+          },
+          "noOfFans": {
+            "type": "number",
+            "format": "double"
+          },
+          "power": {
+            "type": "number",
+            "format": "double"
+          },
+          "currentFan": {
+            "type": "number",
+            "format": "double"
+          },
+          "tubeVolume": {
+            "type": "number",
+            "format": "double"
+          },
+          "weight": {
+            "type": "number",
+            "format": "double"
+          },
+          "diameterInlet": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "diameterOutlet": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "price": {
+            "type": "number",
+            "format": "double"
+          },
+          "subCooling": {
+            "type": "number",
+            "format": "double"
+          },
+          "compressor": {
+            "type": "number",
+            "format": "double"
+          },
+          "atmPressureInMetric": {
+            "type": "number",
+            "format": "double"
+          },
+          "condensing": {
+            "type": "number",
+            "format": "double"
+          },
+          "dryBulb": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PerformanceQuery": {
+        "required": [
+          "airFlowDirection",
+          "altitude",
+          "atmosphericPress",
+          "compressor",
+          "condenserModel",
+          "condenserType",
+          "condensing",
+          "distance",
+          "dryBulb",
+          "fansConnection",
+          "id",
+          "refrigerantType",
+          "relHumidity",
+          "splValue",
+          "subCooling",
+          "thermalCapacity",
+          "tolerance",
+          "unitsType"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "condenserType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "condenserModel": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "fansConnection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "airFlowDirection": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "unitsType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "condensing": {
+            "type": "number",
+            "format": "double"
+          },
+          "refrigerantType": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "atmosphericPress": {
+            "type": "number",
+            "format": "double"
+          },
+          "splValue": {
+            "type": "number",
+            "format": "double"
+          },
+          "distance": {
+            "type": "number",
+            "format": "double"
+          },
+          "thermalCapacity": {
+            "type": "number",
+            "format": "double"
+          },
+          "tolerance": {
+            "type": "number",
+            "format": "double"
+          },
+          "compressor": {
+            "type": "number",
+            "format": "double"
+          },
+          "subCooling": {
+            "type": "number",
+            "format": "double"
+          },
+          "dryBulb": {
+            "type": "number",
+            "format": "double"
+          },
+          "altitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "relHumidity": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

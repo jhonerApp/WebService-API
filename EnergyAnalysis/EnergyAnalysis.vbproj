@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>EnergyAnalysis</RootNamespace>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CtlThermokeyCondensers\CtlThermokeyCondensers.vbproj" />
+    <ProjectReference Include="..\CtlThermokeyDataIII\CtlThermokeyDataIII.vbproj" />
+  </ItemGroup>
+
+</Project>

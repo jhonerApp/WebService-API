@@ -1,0 +1,15 @@
+version: '3.4'
+
+services:
+  cardanows:
+    image: cardanows
+    container_name: cardano-ws
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    ports:
+      - "5001:5001"
+    environment:
+    - ASPNETCORE_ENVIRONMENT=Production
+    - DOTNET_RUNNING_IN_CONTAINER=true
+    restart: unless-stopped

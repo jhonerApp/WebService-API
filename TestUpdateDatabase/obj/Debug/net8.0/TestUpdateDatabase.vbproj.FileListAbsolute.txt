@@ -1,0 +1,14 @@
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\bin\Debug\net8.0\TestUpdateDatabase.exe
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\bin\Debug\net8.0\TestUpdateDatabase.deps.json
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\bin\Debug\net8.0\TestUpdateDatabase.runtimeconfig.json
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\bin\Debug\net8.0\TestUpdateDatabase.dll
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\bin\Debug\net8.0\TestUpdateDatabase.pdb
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.AssemblyInfoInputs.cache
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.AssemblyInfo.vb
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.vbproj.CoreCompileInputs.cache
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.dll
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\refint\TestUpdateDatabase.dll
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.pdb
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\TestUpdateDatabase.genruntimeconfig.cache
+D:\Repository\Thermal\Cardano-ws-main\database\TestUpdateDatabase\obj\Debug\net8.0\ref\TestUpdateDatabase.dll

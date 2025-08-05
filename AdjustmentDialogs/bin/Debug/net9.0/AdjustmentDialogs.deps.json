@@ -1,0 +1,84 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "AdjustmentDialogs/1.0.0": {
+        "dependencies": {
+          "CtlThermokeyCondensers": "1.0.0",
+          "CtlThermokeyDataIII": "1.0.0",
+          "InstinctCodeII": "1.0.0.0"
+        },
+        "runtime": {
+          "AdjustmentDialogs.dll": {}
+        }
+      },
+      "CtlThermokeyCondensers/1.0.0": {
+        "dependencies": {
+          "CtlThermokeyDataIII": "1.0.0",
+          "FanNoiseMachine": "1.0.0"
+        },
+        "runtime": {
+          "CtlThermokeyCondensers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CtlThermokeyDataIII/1.0.0": {
+        "runtime": {
+          "CtlThermokeyDataIII.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FanNoiseMachine/1.0.0": {
+        "runtime": {
+          "FanNoiseMachine.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "InstinctCodeII/1.0.0.0": {
+        "runtime": {
+          "InstinctCodeII.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AdjustmentDialogs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CtlThermokeyCondensers/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CtlThermokeyDataIII/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FanNoiseMachine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "InstinctCodeII/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

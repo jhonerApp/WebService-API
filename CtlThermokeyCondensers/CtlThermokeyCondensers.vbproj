@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>CtlThermokeyCondensers</RootNamespace>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <ProjectReference Include="..\CtlThermokeyDataIII\CtlThermokeyDataIII.vbproj" />
+	  <ProjectReference Include="..\FanNoiseMachine\FanNoiseMachine.vbproj" />
+    <Reference Include="InstinctCodeII">
+      <HintPath>..\InstinctCodeII\InstinctCodeII.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Cardano_ws_main</RootNamespace>
+    <UserSecretsId>b9a18613-12e4-4dd8-ab0b-0ed5e840f7f7</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.3.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="9.0.7" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.4" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="8.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+	  <ProjectReference Include="..\AdjustmentDialogs\AdjustmentDialogs.vbproj" />
+	  <ProjectReference Include="..\CtlDialogsCustomers\CtlDialogsCustomers.vbproj" />
+	  <ProjectReference Include="..\CtlThermokeyCondensers\CtlThermokeyCondensers.vbproj" />
+	  <ProjectReference Include="..\CtlThermokeyDataIII\CtlThermokeyDataIII.vbproj" />
+	  <ProjectReference Include="..\FanNoiseMachine\FanNoiseMachine.vbproj" />
+	  <ProjectReference Include="..\EnergyAnalysis\EnergyAnalysis.vbproj" />
+    <ProjectReference Include="..\Cardano.Database\Cardano.Database.vbproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="InstinctCodeII">
+      <HintPath>..\InstinctCodeII\InstinctCodeII.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

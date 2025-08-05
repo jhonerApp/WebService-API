@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Nvy2JCwOvRIofapL2WbmFrF0LPbvv6N/i/9ijStW9Fo=",
+  "Source": "Cardano-ws-main",
+  "BasePath": "_content/Cardano-ws-main",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
